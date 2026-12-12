@@ -372,9 +372,6 @@ body:not(.travelling) .rail a{pointer-events:none}
 .pc-front img{width:100%;object-fit:contain}
 .pc-front .fig-top{max-height:34%;padding-bottom:10px;border-bottom:1px solid #ECEEF2}
 .pc-front .fig-bot{max-height:62%}
-.pc-front.dash{background:#F4F6F8}
-.pc-front.dash{gap:16px}
-.pc-front.dash img{border-radius:6px;box-shadow:0 10px 30px rgba(20,22,26,.12);max-height:48%}
 .pc-front.paper{background:var(--navy);color:var(--cream);border:none;padding:clamp(1.4rem,2.6vw,2.4rem);justify-content:space-between}
 .paper-kicker{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;opacity:.8;border-bottom:1px solid rgba(244,239,230,.2);padding-bottom:.9rem}
 .paper-prize{padding:.26rem .7rem;border-radius:999px;background:var(--accent-btn);color:#fff;font-weight:600}
@@ -388,6 +385,7 @@ body:not(.travelling) .rail a{pointer-events:none}
 .pc-stamp img{width:100%;height:100%;object-fit:cover}
 .pc-postmark{position:absolute;top:26px;right:46px;width:90px;height:90px;color:var(--ink);opacity:.42;transform:rotate(-12deg);pointer-events:none}
 .pc-num{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);padding-right:146px}
+.pc-note{margin-top:.9rem;font-size:.86rem;line-height:1.55;opacity:.78;font-style:italic}
 .pc-back h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.9vw,2.6rem);line-height:1.08;margin:.8rem 0 .9rem;padding-right:136px}
 .pc-back p{opacity:.82;font-size:.98rem;line-height:1.6}
 .pc-back ul{margin-top:1.1rem;list-style:none;display:grid;gap:.5rem;font-size:.91rem;line-height:1.45}
@@ -537,8 +535,6 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
   .postcard{grid-template-columns:1fr;min-height:auto}
   .pc-front{aspect-ratio:16 / 11}
   .pc-front.paper{aspect-ratio:auto;gap:1.2rem}
-  .pc-front.dash img + img{display:none}
-  .pc-front.dash img{max-height:none}
   .pc-back{padding:22px 6px 8px 8px}
   .pc-postmark{display:none}
   .pc-num{padding-right:80px}
@@ -1018,12 +1014,12 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
   <div>
     <p class="lede reveal">Now I live in Nürnberg, between the Kaiserburg and the Pegnitz, and study <em>International Information Systems</em> at FAU. The question I kept asking at EY finally has a name: <em>process mining.</em></p>
     <div class="body-copy">
-      <p>In my first semester I’m learning Python and C and focusing on business process management, process mining, process analytics and process compliance. Longer term, I’m heading towards IT auditing, enterprise systems and technology risk. In the evenings I build things that answer real questions, like the two projects you’ll find a little further down.</p>
+      <p>Coming from auditing, I’m now building my technical foundation: in <em>Introduction to Computer Science</em> I’m learning to program in C and Python, and my focus is on business process management, process mining, process analytics and process compliance. Longer term, I’m heading towards IT auditing, enterprise systems and technology risk. Alongside my courses I practise on real data, like the process-mining study a little further down.</p>
     </div>
     <div class="facts">
       <div><b>M.Sc. IIS</b>International Information Systems · 1st semester</div>
       <div><b>BPM</b>Process management &amp; process analytics</div>
-      <div><b>Python · C</b>Programming, from scratch, properly</div>
+      <div><b>C · Python</b>Introduction to Computer Science, from the ground up</div>
     </div>
     <div class="polaroids">
       <figure class="polaroid" style="--r:-2.5deg">
@@ -1046,37 +1042,38 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
   <h2 class="display">What I packed for the <em>next stop.</em></h2>
   <div class="groups">
     <div class="group">
-      <h3><span>01</span>Process &amp; enterprise systems</h3>
+      <h3><span>01</span>From work &amp; research</h3>
       <div class="tags">
-        <span class="tag">Business Process Management</span>
-        <span class="tag">Process Mining (pm4py)</span>
-        <span class="tag">REA Framework</span>
-        <span class="tag">Data Flow Diagrams</span>
-        <span class="tag">Flowcharts &amp; BPMN</span>
-        <span class="tag">MS Dynamics AX 2012</span>
-        <span class="tag">Internal Controls &amp; IT Audit</span>
-      </div>
-    </div>
-    <div class="group">
-      <h3><span>02</span>Data analysis &amp; programming</h3>
-      <div class="tags">
-        <span class="tag">Python (pandas · NumPy · Plotly)</span>
-        <span class="tag">Streamlit</span>
-        <span class="tag">Microsoft Excel (audit)</span>
-        <span class="tag">RapidMiner</span>
-        <span class="tag">R</span>
-        <span class="tag">C (learning)</span>
-        <span class="tag">Git &amp; Jupyter</span>
-      </div>
-    </div>
-    <div class="group">
-      <h3><span>03</span>Research &amp; teaching</h3>
-      <div class="tags">
-        <span class="tag">Research Planning</span>
-        <span class="tag">Task Delegation</span>
-        <span class="tag">Academic Communication</span>
+        <span class="tag">Audit &amp; Internal Controls (EY)</span>
+        <span class="tag">Analytical Procedures &amp; Reconciliations</span>
+        <span class="tag">Documenting Financial Data Flows</span>
         <span class="tag">Audit Documentation</span>
+        <span class="tag">Microsoft Excel (very good)</span>
+        <span class="tag">Research Planning &amp; Coordination</span>
         <span class="tag">Mathematics &amp; English Tutoring</span>
+      </div>
+    </div>
+    <div class="group">
+      <h3><span>02</span>From my studies</h3>
+      <div class="tags">
+        <span class="tag">ERP &amp; Accounting Information Systems</span>
+        <span class="tag">MS Dynamics AX 2012</span>
+        <span class="tag">REA Framework</span>
+        <span class="tag">Data Flow Diagrams &amp; Flowcharts</span>
+        <span class="tag">Information Security &amp; Internal Controls</span>
+        <span class="tag">Statistics</span>
+        <span class="tag">RapidMiner &amp; R</span>
+      </div>
+    </div>
+    <div class="group">
+      <h3><span>03</span>Learning now, at FAU</h3>
+      <div class="tags">
+        <span class="tag">Introduction to Computer Science</span>
+        <span class="tag">C (basics)</span>
+        <span class="tag">Python (basics · pandas · pm4py)</span>
+        <span class="tag">Business Process Management &amp; BPMN</span>
+        <span class="tag">Process Mining</span>
+        <span class="tag">Git &amp; Jupyter</span>
       </div>
     </div>
     <div class="group">
@@ -1097,57 +1094,11 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
 <section class="postcards" id="postcards" data-hud="off" data-theme="dusk" data-leg="4" data-stop="05" data-place="Nürnberg" data-coord="49.45°N, 11.08°E" data-tz="Europe/Berlin">
   <div class="postcards-head">
     <p class="eyebrow">Postcards from my desk</p>
-    <h2 class="display">Things I’ve built &amp; <em>studied.</em></h2>
+    <h2 class="display">What I’ve researched &amp; <em>analysed.</em></h2>
   </div>
   <div class="stack">
 
     <article class="postcard" style="--i:0;--r:-.6deg">
-      <div class="pc-front">
-        <img width="1349" height="299" class="fig-top" src="assets/img/projects/helpdesk-dfg.webp" alt="Performance directly-follows graph of the top 10 helpdesk ticket variants" loading="lazy">
-        <img width="1098" height="628" class="fig-bot" src="assets/img/projects/helpdesk-ttr.webp" alt="Box plot comparing time to resolve across wait and rework categories" loading="lazy">
-      </div>
-      <div class="pc-back">
-        <div class="pc-stamp"><img width="132" height="164" src="assets/img/stamps/nbg-vintage.webp" alt="" loading="lazy"></div>
-        <svg class="pc-postmark" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="pm1" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/><text font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="currentColor"><textPath href="#pm1">NÜRNBERG ★ PROCESS MINING ★ PYTHON ★ </textPath></text><text x="60" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="currentColor">2026</text></svg>
-        <div class="pc-num">Postcard No. 1 · Process mining</div>
-        <h3>Where do helpdesk tickets get stuck?</h3>
-        <p>An end-to-end process-mining study of 4,580 real IT support tickets (4TU.ResearchData event log): how tickets actually flow, how reliable the KPIs are, and which factors go with slow resolutions.</p>
-        <ul>
-          <li>Inductive Miner BPMN on the top 10 variants (87.7% of tickets · fitness 0.997, precision 0.889)</li>
-          <li>Showed that time to close overstates handling time ~6×: resolve-to-close gaps cluster at 15 and 30 days, a batch-close pattern</li>
-          <li>Median time to resolve 19.8 days with a Wait vs. 2.9 without (6.8×), rework 3.2×; a reproducible Python &amp; pm4py notebook</li>
-        </ul>
-        <div class="pc-foot">
-          <span class="pc-to">To: the Research &amp; Teaching team, FAU</span>
-          <a class="link" href="https://github.com/nguyenngocdangvyn2003-tech/helpdesk-process-mining" target="_blank" rel="noopener">View on GitHub →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="postcard" style="--i:1;--r:.5deg">
-      <div class="pc-front dash">
-        <img width="1012" height="550" src="assets/img/projects/factory-overview.webp" alt="Smart Factory Monitor predictive-maintenance dashboard showing five CNC machines and a KPI strip" loading="lazy">
-        <img width="948" height="458" src="assets/img/projects/factory-detail.webp" alt="Machine detail for CNC-03: vibration rising towards the alarm limit, with the remaining-useful-life forecast and its ±2 SE band" loading="lazy">
-      </div>
-      <div class="pc-back">
-        <div class="pc-stamp"><img width="132" height="164" src="assets/img/stamps/erl-garden-top.webp" alt="" loading="lazy"></div>
-        <svg class="pc-postmark" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="pm2" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/><text font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="currentColor"><textPath href="#pm2">NÜRNBERG ★ INDUSTRY 4.0 ★ STREAMLIT ★ </textPath></text><text x="60" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="currentColor">2026</text></svg>
-        <div class="pc-num">Postcard No. 2 · Industry 4.0 analytics</div>
-        <h3>Smart Factory Monitor</h3>
-        <p>An interactive predictive-maintenance control room for five simulated CNC machines: it detects vibration spikes, forecasts remaining useful life (RUL) and turns warnings into scheduled maintenance tickets.</p>
-        <ul>
-          <li>RUL forecast from a log-vibration trend with a ±2 SE trend band; tells sensor glitches apart from bearing wear</li>
-          <li>Live replay: dispatching a 4 h planned service avoids a projected 26 h unplanned repair; the ticket queue exports to CSV</li>
-          <li>Python, Streamlit, Plotly &amp; 19 pytest tests, incl. no false warnings on the healthy machines in the default replay</li>
-        </ul>
-        <div class="pc-foot">
-          <span class="pc-to">To: the Research &amp; Teaching team, FAU</span>
-          <a class="link" href="https://github.com/nguyenngocdangvyn2003-tech/industry40-dashboard" target="_blank" rel="noopener">View on GitHub →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="postcard" style="--i:2;--r:-.3deg">
       <div class="pc-front paper" aria-label="Research paper summary: Sustainable Development of Vietnam's Corporate Bond Market">
         <div class="paper-kicker"><span>SRAA · UEH · 10/2023</span><span class="paper-prize">Prize C</span></div>
         <div class="paper-title">Sustainable Development of Vietnam’s Corporate Bond Market According to International Experience</div>
@@ -1159,7 +1110,7 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
       <div class="pc-back">
         <div class="pc-stamp"><img width="132" height="164" src="assets/img/stamps/saigon-bluehour.webp" alt="" loading="lazy"></div>
         <svg class="pc-postmark" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="pm3" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/><text font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="currentColor"><textPath href="#pm3">SÀI GÒN ★ RESEARCH ★ UEH ★ PRIZE C ★ </textPath></text><text x="60" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="currentColor">2023</text></svg>
-        <div class="pc-num">Postcard No. 3 · Research &amp; leadership</div>
+        <div class="pc-num">Postcard No. 1 · Research &amp; leadership</div>
         <h3>Vietnam’s corporate bond market</h3>
         <p>I led a three-member team in UEH’s Accounting &amp; Auditing Scientific Research Competition (SRAA, 10/2023), examining sustainable bond-market development through international regulatory experience.</p>
         <ul>
@@ -1169,6 +1120,30 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
         </ul>
         <div class="pc-foot">
           <span class="pc-to">To: the Research &amp; Teaching team, FAU</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="postcard" style="--i:1;--r:.5deg">
+      <div class="pc-front">
+        <img width="1349" height="299" class="fig-top" src="assets/img/projects/helpdesk-dfg.webp" alt="Performance directly-follows graph of the top 10 helpdesk ticket variants" loading="lazy">
+        <img width="1098" height="628" class="fig-bot" src="assets/img/projects/helpdesk-ttr.webp" alt="Box plot comparing time to resolve across wait and rework categories" loading="lazy">
+      </div>
+      <div class="pc-back">
+        <div class="pc-stamp"><img width="132" height="164" src="assets/img/stamps/nbg-vintage.webp" alt="" loading="lazy"></div>
+        <svg class="pc-postmark" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="pm1" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/><text font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2" fill="currentColor"><textPath href="#pm1">NÜRNBERG ★ PROCESS MINING ★ PYTHON ★ </textPath></text><text x="60" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="currentColor">2026</text></svg>
+        <div class="pc-num">Postcard No. 2 · Process mining</div>
+        <h3>Where do helpdesk tickets get stuck?</h3>
+        <p>My own process-mining study of 4,580 real IT support tickets (a public 4TU.ResearchData event log), approached the way I would approach an audit: how tickets actually flow, whether the KPIs can be trusted, and which factors go with slow resolutions.</p>
+        <ul>
+          <li>Process model of the 10 most common paths (87.7% of tickets) that fits the data well (fitness 0.997, precision 0.889)</li>
+          <li>Showed that time to close overstates handling time ~6×: resolve-to-close gaps cluster at 15 and 30 days, a batch-close pattern</li>
+          <li>Median time to resolve 19.8 days with a Wait vs. 2.9 without (6.8×); rework 3.2×</li>
+        </ul>
+        <p class="pc-note">How I worked: I framed the questions, cleaned and checked the data and interpreted the results, using pandas and pm4py while learning Python, with some help on the code.</p>
+        <div class="pc-foot">
+          <span class="pc-to">To: the Research &amp; Teaching team, FAU</span>
+          <a class="link" href="https://github.com/nguyenngocdangvyn2003-tech/helpdesk-process-mining" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
       </div>
     </article>
@@ -1195,7 +1170,7 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
     <div class="portal-content">
       <p class="eyebrow">Application · <span lang="de">Studentische Hilfskraft</span> (HiWi) · Research &amp; Teaching</p>
       <h2 class="display">Next stop: <em>Erlangen.</em></h2>
-      <p class="lead">Nürnberg to Erlangen is the shortest leg of this journey, just 18 km, and the one I’m most excited about. As a first-semester <strong>M.Sc. International Information Systems</strong> student at FAU, I’m applying for a student assistant position in research and teaching, where business processes, data and digital industrial services meet: the questions I began exploring in my process-mining and Smart Factory projects.</p>
+      <p class="lead">Nürnberg to Erlangen is the shortest leg of this journey, just 18 km, and the one I’m most excited about. As a first-semester <strong>M.Sc. International Information Systems</strong> student at FAU, I’m applying for a student assistant position in research and teaching, where business processes, data and digital services meet: the questions I kept asking at EY and began exploring in my process-mining study.</p>
     </div>
     <a class="credit" href="https://commons.wikimedia.org/wiki/File:Erlangen_Schlossplatz.JPG" target="_blank" rel="noopener">Photo: Philipp Hienstorfer · CC BY-SA 4.0</a>
   </div>
@@ -1203,17 +1178,17 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
 
 <section class="why" data-hud="off" data-theme="navy" data-leg="5" data-stop="06" data-place="Erlangen" data-coord="49.60°N, 11.00°E" data-tz="Europe/Berlin">
   <p class="eyebrow">Why me</p>
-  <h2 class="display">What I’d bring to your team from <em>week one.</em></h2>
+  <h2 class="display">What I’d bring to <em>your team.</em></h2>
   <div class="why-grid">
     <div class="why-card">
       <div class="k">i.</div>
-      <h3>Process analytics &amp; data rigour</h3>
-      <p>From EY assurance reconciliations to pm4py process mining and Streamlit dashboards, I check data quality before defining KPIs and build reproducible Python workflows.</p>
+      <h3>Structured research &amp; coordination</h3>
+      <p>I led a three-member team to Prize C in UEH’s SRAA research competition: planning milestones, delegating tasks and working closely with our academic supervisors.</p>
     </div>
     <div class="why-card">
       <div class="k">ii.</div>
-      <h3>Structured research &amp; documentation</h3>
-      <p>Trained to document financial data flows and internal controls at EY, and experienced in coordinating a prize-winning university research team alongside academic supervisors.</p>
+      <h3>Audit-trained care with data</h3>
+      <p>At EY I documented financial data flows, tested internal controls and investigated discrepancies. I check data quality before I trust a KPI, and I’m now learning to do the same in Python.</p>
     </div>
     <div class="why-card">
       <div class="k">iii.</div>
@@ -1316,8 +1291,7 @@ footer{background:#081A36;color:var(--cream);padding:2.6rem var(--pad) 5rem;font
       <li>Nürnberg Castle: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Burg_N%C3%BCrnberg_02.jpg">DALIBRI</a>, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
       <li>Henkersteg, 1890s: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Hangman_Bridge,_Nuremberg,_Bavaria,_1890s.jpg">Photoglob Zürich / Detroit Publishing Co.</a>, public domain</li>
       <li>Schloss Erlangen: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Erlangen_Schlossplatz.JPG">Philipp Hienstorfer</a>, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li>Schlossgarten Erlangen, aerial (contact): <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Erlangen_Schlossgarten_Luftbild-20230422-RM-165250.jpg">Ermell</a>, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li>Schlossgarten Erlangen, from above (stamp): <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Erlangen_Schlossgarten_Luftbild-20230422-RM-165053.jpg">Ermell</a>, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li>Schlossgarten Erlangen, aerial: <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Erlangen_Schlossgarten_Luftbild-20230422-RM-165250.jpg">Ermell</a>, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
       <li>Dot map derived from <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg">NASA / Wikimedia Commons</a>, public domain</li>
     </ul>
   </details>
